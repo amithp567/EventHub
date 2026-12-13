@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2563EB;
+  --color-primary-dark: #1D4ED8;
+  --color-navy: #0F172A;
+
+  --color-background: #F8FAFC;
+  --color-surface: #FFFFFF;
+
+  --color-border: #E2E8F0;
+
+  --color-text: #334155;
+  --color-muted: #94A3B8;
+}
+@keyframes cardFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.event-card {
+    animation: cardFadeIn 0.8s ease-out both;
+}
