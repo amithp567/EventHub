@@ -1,0 +1,51 @@
+How do I add Celery to run a background job that checks whether the event time is greater than the current time and changes its status to completed?
+
+Change the status if the current time is greater than the event date plus duration.
+
+The project structure is `config`, with `apps → event`.
+
+I got `ModuleNotFoundError: No module named 'packaging'` when running Celery.
+
+When I run `celery -A config beat -l info`, it says the module `config` was not found. My backend directory contains a `server` folder.
+
+What is the correct order for starting Redis, Django, Celery Worker, and Celery Beat?
+
+I got a `FieldError: Cannot resolve keyword 'status' into field`. The available fields belong to the Event model, but the status field is in Booking.
+
+Booking is the model that has the status field, not Event.
+
+What is the time until the next Celery task execution?
+
+How do I check whether the Celery task is running successfully?
+
+How do I automatically change the status of confirmed bookings to completed after the associated event ends?
+
+I want to add GPT and Google Gemini as AI assistance and contributors in my Git commit message.
+
+How do I add the AI contributors using `Co-authored-by` in Git?
+
+How do I add a password validator in the serializer?
+
+How do I verify the first commit along with the initial commit?
+
+How do I add booking filters and sorting?
+
+Why does my test for adding negative seats return 403 instead of 400?
+
+Why does my booking API return 403 in the test?
+
+How do I fix the register serializer?
+
+How do I configure the event list and create API with filters?
+
+How do I debug the 403 errors in my Django REST Framework tests?
+
+How do I check whether my Django test cases are running correctly?
+
+How do I configure separate log files for event management and booking cancellation?
+
+How do I add proper logging for event creation, updates, and cancellations?
+
+How do I configure JWT authentication and role-based permissions for the EventHub backend?
+
+How do I handle event booking and seat availability updates using Django transactions?
