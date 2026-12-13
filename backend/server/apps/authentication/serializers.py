@@ -6,6 +6,7 @@ from rest_framework.exceptions import (
     AuthenticationFailed,
     PermissionDenied
 )
+from django.contrib.auth.password_validation import validate_password
 
 class LoginSerializer(serializers.Serializer):
     email = serializers.EmailField()
@@ -47,6 +48,8 @@ class RegisterSerializer(serializers.Serializer):
             raise serializers.ValidationError(
                 "This email is already registered."
             )
+
+        validate_password(attrs['password'])
 
         return attrs
     

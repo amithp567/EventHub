@@ -36,5 +36,6 @@ class ListBookingSerializer(serializers.ModelSerializer):
             'code',
             'status',
             'total_amount',
-            'event'           
+            'event',
+            'seats'
         ]
