@@ -20,9 +20,18 @@ from .filters import EventFilter
 from rest_framework.filters import SearchFilter, OrderingFilter
 from rest_framework.exceptions import NotFound
 from apps.common.responses import api_response
+from django.db.models import ExpressionWrapper, F, DateTimeField
+from django.utils import timezone
+from rest_framework.parsers import MultiPartParser, FormParser, JSONParser
+
 
 
 class EventListCreateView(ListCreateAPIView):
+    parser_classes = [
+        MultiPartParser,
+        FormParser,
+        JSONParser
+    ]
     pagination_class = EventPagination
     filter_backends = [
         DjangoFilterBackend,
@@ -51,7 +60,14 @@ class EventListCreateView(ListCreateAPIView):
         return [AllowAny()]
 
     def get_queryset(self):
-        return Event.objects.all()
+        return Event.objects.annotate(
+            end_time=ExpressionWrapper(
+                F('date') + F('duration'),
+                output_field=DateTimeField()
+            )
+        ).filter(
+            end_time__gt=timezone.now()
+        )
 
     def get_serializer_class(self):
         if self.request.method == 'POST':
@@ -75,6 +91,11 @@ class EventListCreateView(ListCreateAPIView):
 
 
 class EventUpdateDeleteView(RetrieveUpdateDestroyAPIView):
+    parser_classes = [
+        MultiPartParser,
+        FormParser,
+        JSONParser
+    ]
     permission_classes = [IsAdmin]
     queryset = Event.objects.all()
     serializer_class = EventUpdateSerializer
