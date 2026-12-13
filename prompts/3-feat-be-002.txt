@@ -1,0 +1,21 @@
+[Shared output showing Role: USER, Authenticated: True, Is Admin: False]
+
+Where should I set the password?
+
+[Shared User.objects.create() and set_password() code]
+
+I set the default role to USER in create_user() so that users cannot change their roles.
+
+Can I handle update and delete in the same view?
+
+[Shared EventAddSeatSerializer code]
+
+[Shared EventAddSeatView code]
+
+My list API is not following the standard response structure.
+
+My create and update APIs are also not following the standard response structure.
+
+[Shared EventFilter code]
+
+[Shared EventListCreateView and pagination code]

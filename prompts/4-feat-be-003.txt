@@ -1,0 +1,18 @@
+- Create the booking API using `GenericAPIView`.
+- How should I validate the number of seats?
+- Why do we need `event.available_seats < seats` when we already check `available_seats__gte=seats` in the database update?
+- How can I calculate the total booking amount?
+- How can I check whether an event has already ended using its date and duration?
+- How should I restore the available seats when a booking is cancelled?
+- How can I prevent users from cancelling another user's booking?
+- Create test cases for the booking, listing, and cancellation APIs.
+- Why does my test return `403 Forbidden` instead of the expected response?
+- Why is my admin user being assigned the `USER` role?
+- How should I modify my custom user manager to preserve the role passed to `create_user()`?
+- How can I make the registration API always assign the `USER` role?
+- How should I handle invalid login credentials?
+- Why does my login test return `403` instead of `401`?
+- How should I handle validation errors in my custom API response?
+- How can I implement event search, filtering, and ordering?
+- How should I write test cases for event management APIs?
+- Why did my Django tests run so fast?

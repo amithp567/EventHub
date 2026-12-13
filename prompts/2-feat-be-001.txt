@@ -1,0 +1,11 @@
+- How should I create a generic API response?
+- How should I handle exceptions?
+- Give full code.
+- Write test cases for these views.
+- How do I test the login and register APIs?
+- Why am I getting a database permission error?
+- Give all status codes and exceptions.
+- Why am I getting 403 instead of 401?
+- I didn't configure DEFAULT_AUTHENTICATION_CLASSES globally. Why is it returning 403?
+- How can I return 401 for invalid login credentials?
+- Why am I getting an error in my LoginSerializer?

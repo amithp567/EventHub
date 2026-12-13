@@ -1,0 +1,49 @@
+- I am working on a project using Django REST Framework, PostgreSQL, JWT, dotenv, and CORS. Give me the installation commands.
+
+- Give me the PostgreSQL database configuration.
+
+- What is the issue?
+
+- I want a custom Django admin panel that displays only the UUID, name, email, and role in the list view, with a password change option in the detail view.
+
+- Create an admin form.
+
+- How should I design the Event model?
+
+- How does the booking status change to completed?
+
+- I want to add a duration field so that I can calculate the correct event completion time.
+
+- How do I add the duration field to the model?
+
+- Is there a built-in field for duration?
+
+- What values does the duration field accept?
+
+- What input should the frontend send for the duration field? Give me 10 examples with different values.
+
+- How do I create a duration field in the frontend?
+
+- How can I set a minimum value of 1 for `models.PositiveIntegerField()`?
+
+- Are these the only fields required in the Booking model?
+
+- Create an admin panel for the Booking model.
+
+- I want to create a logging system to record event creation, event modifications, and ticket cancellations.
+
+- What is the industry-standard approach for maintaining logs or audit tables?
+
+- Create configurations for two separate log files: one for cancellations and another for event management.
+
+- I want to use Python's logging system.
+
+- What are `RotatingFileHandler` and `TimedRotatingFileHandler`, and why should I use them in production?
+
+- Does `backupCount` mean that only five backup log files will be created?
+
+- Give me the complete code for the rotating file handler.
+
+- I want two blank lines after every log entry.
+
+- How can I display the event ID and event details in the logs?
