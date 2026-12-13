@@ -1,0 +1,47 @@
+Set up these colors in my `index.css`.
+
+Set it up in Tailwind CSS.
+
+I don't like the select color. Give me a minimal color for that.
+
+Create a navbar with a hamburger menu, with Home, My Bookings, and About.
+
+Remove the right space and strike-through effect of the avatar. I want the name and role under the name.
+
+In mobile view, when the hamburger menu is pressed, show all options. The last option should contain the avatar, name, role, and logout button.
+
+I want the person avatar to be aligned to the right, with right set to 0.
+
+Give me the full code.
+
+In desktop view, give me an avatar. When I click it, a small box should pop up with the name, email, and logout button, along with a logout confirmation window.
+
+Adjust the minimum height to the screen. The navbar and outlet should have a minimum height, and the footer should always be at the bottom when scrolling.
+
+How do I text-align the page?
+
+But my local storage data is set, right?
+
+Yes, protected routes.
+
+I want to write two routes: if the user is logged in and goes to any login page, redirect them to `/`. If the user is not logged in, redirect them to the login page.
+
+Write the registered user with email, password, and full name.
+
+Create a big carousel that automatically moves every 5 seconds. It should contain 5 items with big images and show the name, city, date, and duration. After that, add search, sort, filter, and a list of all events.
+
+Call one API with a limit of 5 for the carousel.
+
+Remove all headings. Use a full-screen image with text over it.
+
+When clicking an item, open a large-screen popup because there is no detail view.
+
+Use `event.jpeg` when no image is available.
+
+Replace "View Detail" with available seats.
+
+Add a booking button in the detail view.
+
+Search automatically while typing, with a timeout.
+
+Search and filter actions should not move the page to the carousel or top.
